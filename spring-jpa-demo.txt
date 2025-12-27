@@ -1,0 +1,90 @@
+Microsoft Windows [Version 10.0.19045.6466]
+(c) Microsoft Corporation. All rights reserved.
+
+D:\stsProjects\TestAppCreate>cd ..
+
+D:\stsProjects>cd spring-jpa-demo
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" init .
+Initialized empty Git repository in D:/stsProjects/spring-jpa-demo/.git/
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" add . 
+warning: LF will be replaced by CRLF in mvnw.cmd.
+The file will have its original line endings in your working directory.
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" remote
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" remote add origin
+usage: git remote add [<options>] <name> <url>
+
+    -f, --fetch           fetch the remote branches
+    --tags                import all tags and associated objects when fetching
+                          or do not fetch any tag at all (--no-tags)
+    -t, --track <branch>  branch(es) to track
+    -m, --master <branch>
+                          master branch
+    --mirror[=<push|fetch>]
+                          set up remote as a mirror to push to or fetch from
+
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" commit -m "Created"
+[master (root-commit) d50cc83] Created
+warning: LF will be replaced by CRLF in mvnw.cmd.
+The file will have its original line endings in your working directory.
+ 12 files changed, 708 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .gitignore
+ create mode 100644 .mvn/wrapper/maven-wrapper.properties
+ create mode 100644 mvnw
+ create mode 100644 mvnw.cmd
+ create mode 100644 pom.xml
+ create mode 100644 src/main/java/com/example/demo/SpringJpaDemoApplication.java
+ create mode 100644 src/main/java/com/example/demo/controller/UserController.java
+ create mode 100644 src/main/java/com/example/demo/model/User.java
+ create mode 100644 src/main/java/com/example/demo/repository/UserRepository.java
+ create mode 100644 src/main/resources/application.properties
+ create mode 100644 src/test/java/com/example/demo/SpringJpaDemoApplicationTests.java
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" remote              
+origin
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" branch -M main
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" branch        
+* main
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" remote add spring-jpa-demo https://github.com/anuppunekar/sprin
+g-jpa-demo.git
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" branch
+* main
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" remote
+spring-jpa-demo
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" push -u spring-jpa-demo main
+Username for 'https://github.com': anuppunekar
+Password for 'https://anuppunekar@github.com': 
+Counting objects: 31, done.
+Delta compression using up to 2 threads.
+Compressing objects: 100% (19/19), done.
+Writing objects: 100% (31/31), 10.52 KiB | 0 bytes/s, done.
+Total 31 (delta 0), reused 0 (delta 0)
+remote: To https://github.com/anuppunekar/spring-jpa-demo.git
+ * [new branch]      main -> main
+Branch main set up to track remote branch main from spring-jpa-demo.
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" logs                        
+git: 'logs' is not a git command. See 'git --help'.
+
+Did you mean this?
+        log
+
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" log 
+commit d50cc83060f7e46a04be313743c91a40324e483b
+Author: anuppunekar <anup.punekar@gmail.com>
+Date:   Sat Dec 27 17:37:37 2025 +0530
+
+    Created
+
+D:\stsProjects\spring-jpa-demo>
