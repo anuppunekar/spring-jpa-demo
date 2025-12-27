@@ -87,4 +87,47 @@ Date:   Sat Dec 27 17:37:37 2025 +0530
 
     Created
 
+D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" add .  
+
+D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" remote 
+spring-jpa-demo
+
+D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" log  
+commit d50cc83060f7e46a04be313743c91a40324e483b
+Author: anuppunekar <anup.punekar@gmail.com>
+Date:   Sat Dec 27 17:37:37 2025 +0530
+
+    Created
+
+D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" commit -m "Created" 
+[main 9886ea0] Created
+ 1 file changed, 90 insertions(+)
+ create mode 100644 spring-jpa-demo.txt
+
+D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" log  
+commit 9886ea0e4408c2dcd51d66b51d28177015505431
+Author: anuppunekar <anup.punekar@gmail.com>
+Date:   Sat Dec 27 18:01:38 2025 +0530
+
+    Created
+
+commit d50cc83060f7e46a04be313743c91a40324e483b
+Author: anuppunekar <anup.punekar@gmail.com>
+Date:   Sat Dec 27 17:37:37 2025 +0530
+
+    Created
+
+D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" push -u spring-jpa-demo main
+Username for 'https://github.com': anuppunekar
+Password for 'https://anuppunekar@github.com': 
+Counting objects: 3, done.
+Delta compression using up to 2 threads.
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (3/3), 1.42 KiB | 0 bytes/s, done.
+Total 3 (delta 1), reused 0 (delta 0)
+remote: Resolving deltas: 100% (1/1), completed with 1 local object.
+To https://github.com/anuppunekar/spring-jpa-demo.git
+   d50cc83..9886ea0  main -> main
+Branch main set up to track remote branch main from spring-jpa-demo.
+
 D:\stsProjects\spring-jpa-demo>
