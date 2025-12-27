@@ -87,24 +87,24 @@ Date:   Sat Dec 27 17:37:37 2025 +0530
 
     Created
 
-D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" add .  
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" add .  
 
-D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" remote 
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" remote 
 spring-jpa-demo
 
-D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" log  
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" log  
 commit d50cc83060f7e46a04be313743c91a40324e483b
 Author: anuppunekar <anup.punekar@gmail.com>
 Date:   Sat Dec 27 17:37:37 2025 +0530
 
     Created
 
-D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" commit -m "Created" 
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" commit -m "Created" 
 [main 9886ea0] Created
  1 file changed, 90 insertions(+)
  create mode 100644 spring-jpa-demo.txt
 
-D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" log  
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" log  
 commit 9886ea0e4408c2dcd51d66b51d28177015505431
 Author: anuppunekar <anup.punekar@gmail.com>
 Date:   Sat Dec 27 18:01:38 2025 +0530
@@ -117,7 +117,7 @@ Date:   Sat Dec 27 17:37:37 2025 +0530
 
     Created
 
-D:\downloads\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" push -u spring-jpa-demo main
+D:\stsProjects\spring-jpa-demo>"D:\Program Files\Git\bin\git.exe" push -u spring-jpa-demo main
 Username for 'https://github.com': anuppunekar
 Password for 'https://anuppunekar@github.com': 
 Counting objects: 3, done.
